@@ -1,0 +1,35 @@
+export const site = {
+  name: "Cedarwell Family Health",
+  shortName: "Cedarwell",
+  tagline: "Healthcare for every stage of life.",
+  phone: "(303) 555-0148",
+  phoneHref: "tel:+13035550148",
+  email: "hello@cedarwellhealth.com",
+  emailHref: "mailto:hello@cedarwellhealth.com",
+  address: "1420 Blake Street, Suite 200",
+  city: "Denver, CO 80202",
+  routes: {
+    services: "/#services",
+    about: "/#about",
+    providers: "/#providers",
+    patientInfo: "/#survey",
+    contact: "/#contact",
+    survey: "/#survey",
+    locations: "/#contact",
+    faq: "/#faq",
+  },
+  hours: [
+    { day: "Monday – Friday", time: "8:00 AM – 6:00 PM" },
+    { day: "Saturday", time: "9:00 AM – 1:00 PM" },
+    { day: "Sunday", time: "Closed" },
+  ],
+  images: {
+    hero: "/hero.png",
+    heroBg: "/hero-bg.png",
+    providers: [
+      "/providers/dr-maya-carter.jpg",
+      "/providers/dr-daniel-reed-v2.jpg",
+      "/providers/dr-olivia-chen.jpg",
+    ],
+  },
+} as const;
